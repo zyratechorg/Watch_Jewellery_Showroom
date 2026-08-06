@@ -1,1 +1,389 @@
-test
+<!DOCTYPE html>
+<html lang="en" data-theme="light" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watch & Jewellery Showroom | Premium Luxury</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand text-nowrap d-flex align-items-center gap-2" href="index.html">
+                <img src="assets/images/logo-main.png" alt="Showroom Logo" style="height: 45px; width: 45px; object-fit: contain; border-radius: 6px;">
+                <div class="d-flex flex-column justify-content-center">
+                    <span class="brand-font" style="line-height: 1;">AURA</span>
+                    <span class="text-secondary" style="font-size: 0.55rem; letter-spacing: 2px; font-weight: 700;">WATCH&JEWELLERY</span>
+                </div>
+            </a>
+
+            <div class="d-flex align-items-center order-lg-3 gap-3">
+                <button id="theme-toggle" class="icon-btn" title="Toggle Theme"><i class="bi bi-moon"></i></button>
+                <button id="rtl-toggle" class="icon-btn" title="Toggle RTL"><span style="font-size:0.85rem; font-weight:bold;">RTL</span></button>
+
+                <div class="desktop-auth-btns d-none d-lg-flex ms-3">
+                    <a href="login.html" class="btn btn-gold">Login</a>
+                </div>
+
+                <button class="navbar-toggler ms-2 border-0" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarContent">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+
+            <div class="collapse navbar-collapse order-lg-2" id="navbarContent">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-4">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">Home</a>
+                        <ul class="dropdown-menu border-0 shadow-sm">
+                            <li><a class="dropdown-item active" href="index.html">Basic</a></li>
+                            <li><a class="dropdown-item" href="index2.html">Modern</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Collections</a>
+                        <ul class="dropdown-menu border-0 shadow-sm">
+                            <li><a class="dropdown-item" href="watches.html">Watches</a></li>
+                            <li><a class="dropdown-item" href="jewellery.html">Jewellery</a></li>
+                            <li><a class="dropdown-item" href="diamonds.html">Diamonds</a></li>
+                            <li><a class="dropdown-item" href="gifting.html">Gifting</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">Heritage</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-lg-none mt-3 pb-3 border-top pt-3 d-flex flex-column gap-2">
+                    <a href="login.html" class="btn btn-gold w-100">Login</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section text-center text-lg-start">
+        <div class="container">
+            <div class="row align-items-center min-vh-75">
+                <div class="col-lg-6 hero-content py-5 py-lg-0">
+                    <span class="hero-subtitle">Timeless Elegance</span>
+                    <h1 class="hero-title brand-font">Discover the Art of Fine Jewellery & Watches</h1>
+                    <p class="lead mb-5 text-secondary pe-lg-5">Curated collections of the world's most prestigious watch brands and bespoke jewellery crafted with unparalleled precision.</p>
+                    <div class="d-flex justify-content-center justify-content-lg-start gap-3">
+                        <a href="#collections" class="btn btn-gold px-4 py-2">Explore Collections</a>
+                        <a href="contact.html" class="btn btn-outline-gold px-4 py-2">Book an Appointment</a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <!-- Image Placeholder Container -->
+                    <div class="premium-img-container shadow-lg rounded" style="height: 600px; background-color: #2a2a2a;">
+                        <div class="h-100 d-flex align-items-center justify-content-center text-white-50 p-4 text-center">
+                            [Premium Hero Image Placeholder - Watches/Jewellery]
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Watch Brands Showcase -->
+    <section id="collections" class="section-padding bg-surface">
+        <div class="container">
+            <div class="section-title text-center mb-5">
+                <span class="text-gold text-uppercase letter-spacing-2 d-block mb-2">Haute Horlogerie</span>
+                <h2 class="brand-font">Prestigious Watch Brands</h2>
+            </div>
+            
+            <div class="row g-4 justify-content-center">
+                <!-- Brand 1 -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="premium-card text-center p-4">
+                        <div class="premium-img-container rounded-circle mx-auto mb-4" style="height: 150px; width: 150px;">
+                            <div class="h-100 d-flex align-items-center justify-content-center text-muted small p-2">
+                                [Brand 1 Logo]
+                            </div>
+                        </div>
+                        <h4 class="brand-font">Brand Heritage</h4>
+                        <!-- Link removed -->
+                    </div>
+                </div>
+                <!-- Brand 2 -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="premium-card text-center p-4">
+                        <div class="premium-img-container rounded-circle mx-auto mb-4" style="height: 150px; width: 150px;">
+                            <div class="h-100 d-flex align-items-center justify-content-center text-muted small p-2">
+                                [Brand 2 Logo]
+                            </div>
+                        </div>
+                        <h4 class="brand-font">Swiss Masterpieces</h4>
+                        <!-- Link removed -->
+                    </div>
+                </div>
+                <!-- Brand 3 -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="premium-card text-center p-4">
+                        <div class="premium-img-container rounded-circle mx-auto mb-4" style="height: 150px; width: 150px;">
+                            <div class="h-100 d-flex align-items-center justify-content-center text-muted small p-2">
+                                [Brand 3 Logo]
+                            </div>
+                        </div>
+                        <h4 class="brand-font">Modern Luxury</h4>
+                        <!-- Link removed -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Jewellery Categories -->
+    <section class="section-padding" style="background-color: var(--bg-color);">
+        <div class="container">
+            <div class="row align-items-center mb-5">
+                <div class="col-md-6">
+                    <span class="text-gold text-uppercase letter-spacing-2 d-block mb-2">Exquisite Craftsmanship</span>
+                    <h2 class="brand-font">Fine Jewellery Collections</h2>
+                </div>
+                <div class="col-md-6 text-md-end mt-3 mt-md-0">
+                    <a href="#" class="btn btn-outline-gold">View Full Catalog</a>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="premium-card border-0">
+                        <div class="premium-img-container" style="height: 400px;">
+                            <div class="h-100 d-flex align-items-center justify-content-center text-muted p-4 text-center">
+                                [Gold Jewellery Image Placeholder]
+                            </div>
+                        </div>
+                        <div class="p-4 text-center bg-surface">
+                            <h4 class="brand-font mb-2">Pure Gold</h4>
+                            <p class="text-secondary small mb-0">Rings, necklaces, and bracelets crafted in 18k and 24k gold.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="premium-card border-0">
+                        <div class="premium-img-container" style="height: 400px;">
+                            <div class="h-100 d-flex align-items-center justify-content-center text-muted p-4 text-center">
+                                [Diamond Collection Image Placeholder]
+                            </div>
+                        </div>
+                        <div class="p-4 text-center bg-surface">
+                            <h4 class="brand-font mb-2">Diamond Elegance</h4>
+                            <p class="text-secondary small mb-0">Ethically sourced diamonds set in breathtaking designs.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mx-auto">
+                    <div class="premium-card border-0">
+                        <div class="premium-img-container" style="height: 400px;">
+                            <div class="h-100 d-flex align-items-center justify-content-center text-muted p-4 text-center">
+                                [Silver & Gemstones Image Placeholder]
+                            </div>
+                        </div>
+                        <div class="p-4 text-center bg-surface">
+                            <h4 class="brand-font mb-2">Silver & Gemstones</h4>
+                            <p class="text-secondary small mb-0">Vibrant precious stones and premium sterling silver.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services & Gifting -->
+    <section class="section-padding bg-surface">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6">
+                    <div class="premium-img-container shadow-sm" style="height: 500px;">
+                        <div class="h-100 d-flex align-items-center justify-content-center text-muted p-4 text-center">
+                            [Repair/Gifting Image Placeholder]
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 ps-lg-5">
+                    <h2 class="brand-font mb-4">Bespoke Services & Gifting</h2>
+                    <p class="text-secondary mb-4">Experience personalized luxury with our comprehensive showroom services. Whether you are looking for the perfect gift or need expert care for your precious items, our specialists are here to assist.</p>
+                    
+                    <ul class="list-unstyled mb-5">
+                        <li class="mb-3 d-flex align-items-start gap-3">
+                            <i class="bi bi-gift fs-4 text-gold"></i>
+                            <div>
+                                <h5 class="brand-font mb-1">Curated Gifting</h5>
+                                <p class="text-secondary small mb-0">Exclusive packaging and personal shopping assistance for unforgettable moments.</p>
+                            </div>
+                        </li>
+                        <li class="mb-3 d-flex align-items-start gap-3">
+                            <i class="bi bi-tools fs-4 text-gold"></i>
+                            <div>
+                                <h5 class="brand-font mb-1">Expert Repair & Maintenance</h5>
+                                <p class="text-secondary small mb-0">Certified horologists and master jewelers dedicated to restoring your pieces.</p>
+                            </div>
+                        </li>
+                        <li class="d-flex align-items-start gap-3">
+                            <i class="bi bi-gem fs-4 text-gold"></i>
+                            <div>
+                                <h5 class="brand-font mb-1">Custom Design</h5>
+                                <p class="text-secondary small mb-0">Bring your vision to life with our bespoke jewellery design service.</p>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <a href="about.html" class="btn btn-outline-gold">Learn More About Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Client Testimonials -->
+    <section class="section-padding bg-light">
+        <div class="container text-center">
+            <span class="text-gold text-uppercase letter-spacing-2 d-block mb-3">Legacy</span>
+            <h2 class="brand-font display-5 mb-5">Client Testimonials</h2>
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-4 col-md-6">
+                    <div class="premium-card p-4 h-100 border-0 bg-white shadow-sm d-flex flex-column">
+                        <i class="bi bi-quote fs-1 text-gold mb-3 text-start"></i>
+                        <p class="text-secondary flex-grow-1 text-start fst-italic">"Aura is more than a showroom; it's a sanctuary for collectors. The expertise of their staff and the curation of their pieces is unparalleled in the industry."</p>
+                        <h6 class="brand-font mt-4 text-start">— Jonathan C., Long-time Collector</h6>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="premium-card p-4 h-100 border-0 bg-white shadow-sm d-flex flex-column">
+                        <i class="bi bi-quote fs-1 text-gold mb-3 text-start"></i>
+                        <p class="text-secondary flex-grow-1 text-start fst-italic">"I entrusted them with designing a bespoke engagement ring. The process was deeply personal, and the result was a breathtaking masterpiece my fiancée cherishes."</p>
+                        <h6 class="brand-font mt-4 text-start">— Emma R., Bespoke Client</h6>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="premium-card p-4 h-100 border-0 bg-white shadow-sm d-flex flex-column">
+                        <i class="bi bi-quote fs-1 text-gold mb-3 text-start"></i>
+                        <p class="text-secondary flex-grow-1 text-start fst-italic">"Their vintage collection is extraordinary. I found a rare 1960s chronograph I had been seeking for a decade. Truly exceptional service."</p>
+                        <h6 class="brand-font mt-4 text-start">— David M., Vintage Enthusiast</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming Exhibitions -->
+    <section class="section-padding border-top" style="border-color: var(--border-color) !important;">
+        <div class="container">
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-8">
+                    <span class="text-gold text-uppercase letter-spacing-2 d-block mb-2">Events</span>
+                    <h2 class="brand-font display-5">Upcoming Exhibitions</h2>
+                </div>
+                <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+                    <a href="contact.html" class="btn btn-outline-gold">RSVP to an Event</a>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="border p-4 position-relative" style="border-color: var(--border-color) !important;">
+                        <div class="position-absolute top-0 end-0 bg-gold text-white px-3 py-1 m-3 rounded small fw-bold">NOV 15</div>
+                        <h4 class="brand-font mb-3">The Art of the Tourbillon</h4>
+                        <p class="text-secondary mb-0">An exclusive showcase featuring independent watchmakers and their most complex tourbillon creations. Champagne reception included.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="border p-4 position-relative" style="border-color: var(--border-color) !important;">
+                        <div class="position-absolute top-0 end-0 bg-gold text-white px-3 py-1 m-3 rounded small fw-bold">DEC 05</div>
+                        <h4 class="brand-font mb-3">High Jewellery Winter Gala</h4>
+                        <p class="text-secondary mb-0">Preview our curated winter collection of rare blue diamonds and bespoke platinum settings. By private invitation only.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Master Watchmaker -->
+    <section class="section-padding bg-surface border-top" style="border-color: var(--border-color) !important;">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-5 text-center text-lg-start">
+                    <div class="d-inline-block rounded-circle bg-light d-flex align-items-center justify-content-center mx-auto mx-lg-0 mb-4" style="width: 250px; height: 250px; border: 5px solid var(--accent-gold);">
+                        <i class="bi bi-tools fs-1 text-secondary opacity-50"></i>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <span class="text-gold text-uppercase letter-spacing-2 d-block mb-2">Artisan Profile</span>
+                    <h2 class="brand-font display-4 mb-4">Meet Our Master Watchmaker</h2>
+                    <p class="text-secondary lead mb-4">With over three decades of experience in Geneva, our head technician oversees every restoration and service.</p>
+                    <p class="text-secondary mb-4">"A watch is a living mechanism. It has a heartbeat. My duty is to ensure it beats flawlessly for generations to come."</p>
+                    <a href="contact.html" class="btn btn-gold px-4 py-2 text-uppercase letter-spacing-1">Schedule a Service</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-5 mb-5">
+                <div class="col-lg-4">
+                    <a class="navbar-brand text-nowrap d-flex align-items-center gap-2 mb-4" href="index.html">
+                        <img src="assets/images/logo-main.png" alt="Showroom Logo" style="height: 45px; width: 45px; object-fit: contain; border-radius: 6px;">
+                        <div class="d-flex flex-column justify-content-center">
+                            <span class="brand-font" style="line-height: 1;">AURA</span>
+                            <span class="text-secondary" style="font-size: 0.55rem; letter-spacing: 2px; font-weight: 700;">WATCH&JEWELLERY</span>
+                        </div>
+                    </a>
+                    <p class="text-secondary mb-4 pe-lg-4">A destination for those who appreciate the finer things in life. Discover a world of luxury watches and exquisite jewellery.</p>
+                    <div class="d-flex gap-2 social-links">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="brand-font mb-4">Explore</h5>
+                    <a href="#" class="footer-link">Watches</a>
+                    <a href="#" class="footer-link">Jewellery</a>
+                    <a href="#" class="footer-link">Gifts</a>
+                    <a href="about.html" class="footer-link">Our Story</a>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="brand-font mb-4">Services</h5>
+                    <a href="#" class="footer-link">Watch Repair</a>
+                    <a href="#" class="footer-link">Jewellery Care</a>
+                    <a href="#" class="footer-link">Custom Design</a>
+                    <a href="#" class="footer-link">Appraisals</a>
+                </div>
+                
+                <div class="col-lg-4 col-md-12">
+                    <h5 class="brand-font mb-4">Visit Our Showroom</h5>
+                    <p class="text-secondary mb-2"><i class="bi bi-geo-alt me-2 text-gold"></i> 100 Prestige Avenue, Luxury District</p>
+                    <p class="text-secondary mb-2"><i class="bi bi-telephone me-2 text-gold"></i> +1 (800) 123-4567</p>
+                    <p class="text-secondary mb-4"><i class="bi bi-envelope me-2 text-gold"></i> concierge@aura.com</p>
+                    <a href="contact.html" class="btn btn-outline-gold w-100">Book a Consultation</a>
+                </div>
+            </div>
+            
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center border-top pt-4" style="border-color: var(--border-color) !important;">
+                <p class="text-secondary small mb-0">&copy; <span id="current-year"></span> Aura Showroom. All rights reserved.</p>
+                <div class="d-flex gap-3 mt-3 mt-md-0">
+                    <a href="#" class="text-secondary small text-decoration-none">Privacy Policy</a>
+                    <a href="#" class="text-secondary small text-decoration-none">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
