@@ -11,6 +11,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
     <!-- Custom CSS -->
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
 </head>
 
 <body>
@@ -27,9 +28,6 @@
             </a>
 
             <div class="d-flex align-items-center order-lg-3 gap-3">
-                <button id="theme-toggle" class="icon-btn" title="Toggle Theme"><i class="bi bi-moon"></i></button>
-                <button id="rtl-toggle" class="icon-btn" title="Toggle RTL"><span style="font-size:0.85rem; font-weight:bold;">RTL</span></button>
-
                 <div class="desktop-auth-btns d-none d-lg-flex ms-3">
                     <a href="login.html" class="btn btn-gold">Login</a>
                 </div>
@@ -48,6 +46,7 @@
                             <li><a class="dropdown-item active" href="index.html">Basic</a></li>
                             <li><a class="dropdown-item" href="index2.html">Modern</a></li>
                         </ul>
+
                     </li>
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Collections</a>
@@ -62,6 +61,11 @@
                     <li class="nav-item"><a class="nav-link" href="about.html">Heritage</a></li>
                     <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
                 </ul>
+                
+                <div class="d-flex align-items-center justify-content-center gap-3 my-3 my-lg-0 ms-lg-3">
+                    <button id="theme-toggle" class="icon-btn" title="Toggle Theme"><i class="bi bi-moon"></i></button>
+                    <button id="rtl-toggle" class="icon-btn" title="Toggle RTL"><span style="font-size:0.85rem; font-weight:bold;">RTL</span></button>
+                </div>
                 <div class="d-lg-none mt-3 pb-3 border-top pt-3 d-flex flex-column gap-2">
                     <a href="login.html" class="btn btn-gold w-100">Login</a>
                 </div>
@@ -72,22 +76,20 @@
     <!-- Hero Section -->
     <section class="hero-section text-center text-lg-start">
         <div class="container">
-            <div class="row align-items-center min-vh-75">
-                <div class="col-lg-6 hero-content py-5 py-lg-0">
+            <div class="row align-items-center h-100">
+                <div class="col-lg-6 hero-content py-4 py-lg-0">
                     <span class="hero-subtitle">Timeless Elegance</span>
                     <h1 class="hero-title brand-font">Discover the Art of Fine Jewellery & Watches</h1>
-                    <p class="lead mb-5 text-secondary pe-lg-5">Curated collections of the world's most prestigious watch brands and bespoke jewellery crafted with unparalleled precision.</p>
+                    <p class="lead mb-4 text-secondary pe-lg-5">Curated collections of the world's most prestigious watch brands and bespoke jewellery crafted with unparalleled precision.</p>
                     <div class="d-flex justify-content-center justify-content-lg-start gap-3">
                         <a href="#collections" class="btn btn-gold px-4 py-2">Explore Collections</a>
                         <a href="contact.html" class="btn btn-outline-gold px-4 py-2">Book an Appointment</a>
                     </div>
                 </div>
-                <div class="col-lg-6">
-                    <!-- Image Placeholder Container -->
-                    <div class="premium-img-container shadow-lg rounded" style="height: 600px; background-color: #2a2a2a;">
-                        <div class="h-100 d-flex align-items-center justify-content-center text-white-50 p-4 text-center">
-                            [Premium Hero Image Placeholder - Watches/Jewellery]
-                        </div>
+                <div class="col-lg-6 d-flex align-items-center py-3">
+                    <!-- Hero Image -->
+                    <div class="premium-img-container shadow-lg rounded w-100" style="height: calc(100vh - 170px); max-height: 600px; background-color: #2a2a2a;">
+                            <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=800&h=800&fit=crop" alt="Luxury Watch and Jewellery Collection" class="w-100 h-100 object-fit-cover rounded">
                     </div>
                 </div>
             </div>
@@ -107,9 +109,7 @@
                 <div class="col-md-4 col-sm-6">
                     <div class="premium-card text-center p-4">
                         <div class="premium-img-container rounded-circle mx-auto mb-4" style="height: 150px; width: 150px;">
-                            <div class="h-100 d-flex align-items-center justify-content-center text-muted small p-2">
-                                [Brand 1 Logo]
-                            </div>
+                            <img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?w=400&h=400&fit=crop" alt="Brand Heritage" class="w-100 h-100 object-fit-cover rounded-circle">
                         </div>
                         <h4 class="brand-font">Brand Heritage</h4>
                         <!-- Link removed -->
@@ -119,9 +119,7 @@
                 <div class="col-md-4 col-sm-6">
                     <div class="premium-card text-center p-4">
                         <div class="premium-img-container rounded-circle mx-auto mb-4" style="height: 150px; width: 150px;">
-                            <div class="h-100 d-flex align-items-center justify-content-center text-muted small p-2">
-                                [Brand 2 Logo]
-                            </div>
+                            <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=400&h=400&fit=crop" alt="Swiss Masterpieces" class="w-100 h-100 object-fit-cover rounded-circle">
                         </div>
                         <h4 class="brand-font">Swiss Masterpieces</h4>
                         <!-- Link removed -->
@@ -131,9 +129,7 @@
                 <div class="col-md-4 col-sm-6">
                     <div class="premium-card text-center p-4">
                         <div class="premium-img-container rounded-circle mx-auto mb-4" style="height: 150px; width: 150px;">
-                            <div class="h-100 d-flex align-items-center justify-content-center text-muted small p-2">
-                                [Brand 3 Logo]
-                            </div>
+                            <img src="https://images.unsplash.com/photo-1587836374828-4dbafa94cf0e?w=400&h=400&fit=crop" alt="Modern Luxury" class="w-100 h-100 object-fit-cover rounded-circle">
                         </div>
                         <h4 class="brand-font">Modern Luxury</h4>
                         <!-- Link removed -->
@@ -160,9 +156,7 @@
                 <div class="col-lg-4 col-md-6">
                     <div class="premium-card border-0">
                         <div class="premium-img-container" style="height: 400px;">
-                            <div class="h-100 d-flex align-items-center justify-content-center text-muted p-4 text-center">
-                                [Gold Jewellery Image Placeholder]
-                            </div>
+                            <img src="https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?w=800&h=800&fit=crop" alt="Gold Jewellery" class="w-100 h-100 object-fit-cover rounded">
                         </div>
                         <div class="p-4 text-center bg-surface">
                             <h4 class="brand-font mb-2">Pure Gold</h4>
@@ -173,9 +167,7 @@
                 <div class="col-lg-4 col-md-6">
                     <div class="premium-card border-0">
                         <div class="premium-img-container" style="height: 400px;">
-                            <div class="h-100 d-flex align-items-center justify-content-center text-muted p-4 text-center">
-                                [Diamond Collection Image Placeholder]
-                            </div>
+                            <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=800&h=800&fit=crop" alt="Diamond Collection" class="w-100 h-100 object-fit-cover rounded">
                         </div>
                         <div class="p-4 text-center bg-surface">
                             <h4 class="brand-font mb-2">Diamond Elegance</h4>
@@ -186,9 +178,7 @@
                 <div class="col-lg-4 col-md-6 mx-auto">
                     <div class="premium-card border-0">
                         <div class="premium-img-container" style="height: 400px;">
-                            <div class="h-100 d-flex align-items-center justify-content-center text-muted p-4 text-center">
-                                [Silver & Gemstones Image Placeholder]
-                            </div>
+                            <img src="https://images.unsplash.com/photo-1599643477877-530eb83abc8e?w=800&h=800&fit=crop" alt="Silver and Gemstones" class="w-100 h-100 object-fit-cover rounded">
                         </div>
                         <div class="p-4 text-center bg-surface">
                             <h4 class="brand-font mb-2">Silver & Gemstones</h4>
@@ -206,9 +196,7 @@
             <div class="row g-5 align-items-center">
                 <div class="col-lg-6">
                     <div class="premium-img-container shadow-sm" style="height: 500px;">
-                        <div class="h-100 d-flex align-items-center justify-content-center text-muted p-4 text-center">
-                            [Repair/Gifting Image Placeholder]
-                        </div>
+                            <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=800&h=800&fit=crop" alt="Watch Repair and Gifting Services" class="w-100 h-100 object-fit-cover rounded">
                     </div>
                 </div>
                 <div class="col-lg-6 ps-lg-5">
@@ -311,8 +299,8 @@
         <div class="container">
             <div class="row align-items-center g-5">
                 <div class="col-lg-5 text-center text-lg-start">
-                    <div class="d-inline-block rounded-circle bg-light d-flex align-items-center justify-content-center mx-auto mx-lg-0 mb-4" style="width: 250px; height: 250px; border: 5px solid var(--accent-gold);">
-                        <i class="bi bi-tools fs-1 text-secondary opacity-50"></i>
+                    <div class="d-inline-block rounded-circle overflow-hidden mx-auto mx-lg-0 mb-4" style="width: 250px; height: 250px; border: 5px solid var(--accent-gold);">
+                        <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=400&h=400&fit=crop" alt="Master Watchmaker" class="w-100 h-100 object-fit-cover">
                     </div>
                 </div>
                 <div class="col-lg-7">

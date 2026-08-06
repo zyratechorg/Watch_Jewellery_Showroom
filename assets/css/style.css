@@ -144,11 +144,12 @@ h1, h2, h3, h4, h5, h6, .brand-font {
 
 /* Hero Section */
 .hero-section {
-    min-height: 80vh;
+    height: calc(100vh - 70px);
     display: flex;
     align-items: center;
     position: relative;
     background-color: var(--surface-color);
+    overflow: hidden;
 }
 
 .hero-content {
@@ -172,6 +173,11 @@ h1, h2, h3, h4, h5, h6, .brand-font {
 }
 
 @media (max-width: 768px) {
+    .hero-section {
+        height: auto;
+        min-height: auto;
+        padding: 2rem 0;
+    }
     .hero-title {
         font-size: 2.5rem;
     }
