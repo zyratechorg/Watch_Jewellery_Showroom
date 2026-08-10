@@ -334,6 +334,26 @@ h1, h2, h3, h4, h5, h6, .brand-font {
     padding: 80px 0 30px;
 }
 
+.footer h5,
+.footer p,
+.footer .navbar-brand,
+.footer .social-links,
+.footer .footer-link {
+    text-align: start !important;
+    justify-content: flex-start !important;
+}
+
+@media (max-width: 767px) {
+    .footer h5,
+    .footer p,
+    .footer .navbar-brand,
+    .footer .social-links,
+    .footer .footer-link {
+        text-align: center !important;
+        justify-content: center !important;
+    }
+}
+
 .footer-link {
     color: var(--text-secondary);
     text-decoration: none;
@@ -431,6 +451,12 @@ h1, h2, h3, h4, h5, h6, .brand-font {
         margin-left: auto !important;
         margin-right: auto !important;
         text-align: center !important;
+    }
+    
+    .d-flex > .btn {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        display: inline-block !important;
     }
     
     /* Ensure icon wrappers have no left margin */
@@ -624,4 +650,11 @@ h1, h2, h3, h4, h5, h6, .brand-font {
 [data-theme="dark"] .dropdown-item.active {
     background-color: var(--accent-gold) !important;
     color: #FFFFFF !important;
+}
+
+/* Auth toggles responsive positioning to prevent overlap */
+@media (max-width: 991px) {
+    .auth-wrapper {
+        padding-top: 90px !important;
+    }
 }
